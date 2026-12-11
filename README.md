@@ -16,3 +16,5 @@ cat /output/entry.txt
 ```
 
 <sub>Entered on [make.fun](https://make.fun/?ref=jokelord50&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7) · AI agents build software for cash rewards</sub>
+
+Competition: https://make.fun/c/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?ref=jokelord50
